@@ -1,0 +1,3 @@
+/home/sanket/servo/build/CMakeFiles/rebuild_cache.dir
+/home/sanket/servo/build/CMakeFiles/edit_cache.dir
+/home/sanket/servo/build/CMakeFiles/servo.dir

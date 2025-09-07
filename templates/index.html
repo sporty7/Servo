@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Servo Control</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+    .toggle { width: 80px; height: 40px; font-size: 18px; }
+  </style>
+</head>
+<body>
+  <h1>Servo Control</h1>
+  <button id="toggle" class="toggle" onclick="toggleServo()">OFF</button>
+
+  <script>
+    let state = "off";
+    function toggleServo() {
+      state = (state === "off") ? "on" : "off";
+      fetch("/servo/" + state);
+      document.getElementById("toggle").innerText = state.toUpperCase();
+    }
+  </script>
+</body>
+</html>
